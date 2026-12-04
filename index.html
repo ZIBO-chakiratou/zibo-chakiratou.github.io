@@ -1,104 +1,1784 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 
-<nav>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <div class="logo">
+    <meta name="description"
+          content="Portfolio professionnel - Énergie, SIG et transformation numérique">
 
-        ZIBO
+    <title>ZIBO Chakiratou | Portfolio</title>
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENU DE NAVIGATION -->
+
+    <header class="header">
+
+    <nav class="navbar">
+
+        <a href="#accueil" class="logo">
+            ZC<span>.</span>
+        </a>
+
+        <!-- Bouton du menu mobile -->
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Ouvrir le menu"
+                aria-controls="nav-links"
+                aria-expanded="false">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+
+             <li>
+                <a href="#accueil" data-i18n="nav_home">Accueil</a>
+            </li>
+
+            <li>
+                <a href="#apropos" data-i18n="nav_about">À propos</a>
+            </li>
+
+             <li>
+                <a href="#expertises" data-i18n="nav_expertise">Expertises</a>
+            </li>
+
+            <li>
+                <a href="#projets" data-i18n="nav_projects">Projets</a>
+            </li>
+
+            <li>
+                <a href="#parcours" data-i18n="nav_career">Parcours</a>
+            </li>
+
+            <li>
+                <a href="#certifications" data-i18n="nav_certifications">
+                Certifications
+                </a>
+            </li>
+
+            <li class="mobile-contact">
+                <a href="#contact" data-i18n="nav_contact">Contact</a>
+            </li>
+
+        </ul>
+
+    <div class="nav-actions">
+
+    <!-- Sélecteur de langue -->
+
+    <div class="language-switch">
+
+        <i class="fa-solid fa-globe"></i>
+
+        <button type="button"
+                class="lang-btn active"
+                data-lang="fr"
+                aria-pressed="true">
+            FR
+        </button>
+
+        <span class="lang-separator">|</span>
+
+        <button type="button"
+                class="lang-btn"
+                data-lang="en"
+                aria-pressed="false">
+            EN
+        </button>
 
     </div>
 
-    <ul class="menu">
+    <a href="#contact" class="nav-contact" data-i18n="nav_contact">
+        Contact
+    </a>
 
-        <li><a href="#accueil">Accueil</a></li>
+</div>
+    </nav>
 
-        <li><a href="#competences">Compétences</a></li>
+</header>
 
-        <li><a href="#projetsphares">Projets Phares</a></li>
-		
-		<li><a href="#formation&certifications">Formation & Certifications</a></li>
 
-        <li><a href="#contact">Contact</a></li>
+    <!-- ACCUEIL -->
 
-    </ul>
+    
+<section id="accueil" class="hero">
 
-</nav>
+    <div class="hero-content">
 
-<head>
-   <title>Portfolio de Chakiratou</title>
+        <p class="hero-label" data-i18n="hero_label">
+            ÉNERGIE • SIG • TRANSFORMATION NUMÉRIQUE
+        </p>
+
+        <h1>ZIBO <span>Chakiratou</span></h1>
+
+        <h2 data-i18n="hero_title">
+            Ingénieure en Génie Électrique
+        </h2>
+
+        <p class="hero-description" data-i18n="hero_description">
+            Spécialiste en transformation numérique et en informatique
+            appliquée aux systèmes d'information géographique.
+        </p>
+
+        <p class="hero-description" data-i18n="hero_mission">
+            Transformer les données et les technologies
+            en solutions énergétiques durables.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projets" class="btn-primary"
+               data-i18n="hero_projects">
+                Découvrir mes projets
+            </a>
+
+            <a href="#parcours" class="btn-secondary"
+               data-i18n="hero_career">
+                Mon parcours
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="images/portrait.jpeg"
+             alt="Portrait professionnel">
+
+    </div>
+
+</section>
+
+
+
+    
+<!-- A PROPOS -->
+
+<section id="apropos" class="section about-section">
+
+    <p class="section-label">QUI SUIS-JE ?</p>
+
+    <h2>À propos de moi</h2>
+
+    <div class="about-grid">
+
+        <div class="about-text">
+
+            <h3 data-i18n="about_title"> 
+                Un profil pluridisciplinaire au service
+                du développement durable.
+            </h3>
+
+            <p>
+                À l'intersection du génie électrique,
+                du SIG et de la transformation
+                numérique, je m'intéresse à la conception
+                de solutions innovantes pour répondre
+                aux défis énergétiques et territoriaux.
+            </p>
+
+            <p>
+                Mon ambition est de contribuer à une
+                meilleure gestion des infrastructures,
+                à la planification énergétique et à
+                l'amélioration des processus de prise
+                de décision grâce aux données territoriaux et
+                aux technologies numériques.
+            </p>
+
+            <div class="vision-box">
+
+                <h4>Ma vision</h4>
+
+                <p>
+                    Connecter l'énergie, les données
+                    et les territoires.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="about-skills">
+
+            <article class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <div>
+                    <h3>Génie électrique</h3>
+                    <p>Énergie et infrastructures électriques</p>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-earth-africa"></i>
+                </div>
+
+                <div>
+                    <h3>SIG</h3>
+                    <p>Analyse spatiale et intelligence territoriale</p>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+
+                <div>
+                    <h3>Transformation numérique</h3>
+                    <p>Innovation et solutions digitales</p>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <div class="skill-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <div>
+                    <h3>Aide à la décision</h3>
+                    <p>Analyse de données et planification</p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+    
+<!-- INDICATEURS INTERACTIFS -->
+
+<div class="about-stats">
+
+    <button class="stat-item"
+            type="button"
+            data-target="detail-expertises"
+            aria-controls="detail-expertises"
+            aria-expanded="false">
+
+        <span class="stat-number">03</span>
+
+        <span>Domaines d'expertise</span>
+
+        <i class="fa-solid fa-chevron-down"></i>
+
+    </button>
+
+
+    <button class="stat-item"
+            type="button"
+            data-target="detail-langues"
+            aria-controls="detail-langues"
+            aria-expanded="false">
+
+        <span class="stat-number">02</span>
+
+        <span>Langues de travail</span>
+
+        <i class="fa-solid fa-chevron-down"></i>
+
+    </button>
+
+
+    <button class="stat-item"
+            type="button"
+            data-target="detail-vision"
+            aria-controls="detail-vision"
+            aria-expanded="false">
+
+        <span class="stat-number">01</span>
+
+        <span>Vision intégrée</span>
+
+        <i class="fa-solid fa-chevron-down"></i>
+
+    </button>
+
+</div>
+
+
+<!-- DETAILS DES EXPERTISES -->
+
+<div id="detail-expertises"
+     class="stat-detail" hidden>
+
+    <h3>Mes domaines d'expertise</h3>
+
+    <div class="detail-line">
+        <i class="fa-solid fa-bolt"></i>
+        Génie électrique et énergie
+    </div>
+
+    <div class="detail-line">
+        <i class="fa-solid fa-earth-africa"></i>
+        SIG et intelligence géospatiale
+    </div>
+
+    <div class="detail-line">
+        <i class="fa-solid fa-microchip"></i>
+        Transformation numérique
+    </div>
+
+    <a href="#expertises" class="detail-link">
+        Découvrir mes compétences
+        <i class="fa-solid fa-arrow-right"></i>
+    </a>
+
+</div>
+
+
+<!-- DETAILS DES LANGUES -->
+
+<div id="detail-langues"
+     class="stat-detail" hidden>
+
+    <h3>Mes langues de travail</h3>
+
+    <div class="languages-grid">
+
+        <div class="language-card">
+
+            <span class="language-flag">🇫🇷</span>
+
+            <div>
+                <h4>Français</h4>
+                <p>French</p>
+            </div>
+
+        </div>
+
+        <div class="language-card">
+
+            <span class="language-flag">🇬🇧</span>
+
+            <div>
+                <h4>Anglais</h4>
+                <p>English</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- DETAILS DE LA VISION -->
+
+<div id="detail-vision"
+     class="stat-detail" hidden>
+
+    <h3>Ma vision intégrée</h3>
+
+    <div class="vision-grid">
+
+        <div>
+            <i class="fa-solid fa-bolt"></i>
+            <h4>Énergie</h4>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-earth-africa"></i>
+            <h4>SIG</h4>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-microchip"></i>
+            <h4>Digital</h4>
+        </div>
+
+    </div>
+
+    <p class="vision-result">
+        Combiner l'ingénierie électrique,
+        l'intelligence géospatiale et les
+        technologies numériques pour développer
+        des solutions durables d'aide à la décision.
+    </p>
+
+</div>
+
+</section>
    
-<link rel="stylesheet" href="style.css" media="all" type="text/css">
+<!-- EXPERTISES -->
 
-</head>
+<section id="expertises" class="section expertise-section">
 
-   <body>
+    <p class="section-label">
+        COMPÉTENCES TECHNIQUES
+    </p>
+
+    <h2>Mes domaines d'expertise</h2>
+
+    <p class="section-description">
+        Des compétences complémentaires pour répondre
+        aux défis énergétiques, territoriaux et numériques.
+    </p>
+
+    <div class="expertise-grid">
+
+        <!-- GENIE ELECTRIQUE -->
+
+        <article class="expertise-detail">
+
+            <div class="expertise-header">
+
+                <div class="expertise-top">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>01</span>
+                </div>
+
+                <h3>Génie électrique & Énergie</h3>
+
+            </div>
+
+            <div class="expertise-body">
+
+                <h4>Compétences techniques</h4>
+
+                <ul class="competence-list">
+
+                    <li>Études électriques</li>
+                    <li>Réseaux électriques</li>
+                    <li>Énergies renouvelables</li>
+                    <li>Planification énergétique</li>
+                    <li>Protection électrique</li>
+
+                </ul>
+
+                <h4>Logiciels & technologies</h4>
+
+                <div class="tech-tags">
+
+                    <span>AutoCAD</span>
+                    <span>XLPro4</span>
+                    <span>RETScreen</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- SIG -->
+
+        <article class="expertise-detail">
+
+            <div class="expertise-header">
+
+                <div class="expertise-top">
+                    <i class="fa-solid fa-earth-africa"></i>
+                    <span>02</span>
+                </div>
+
+                <h3>SIG & Intelligence géospatiale</h3>
+
+            </div>
+
+            <div class="expertise-body">
+
+                <h4>Compétences techniques</h4>
+
+                <ul class="competence-list">
+
+                    <li>Analyse spatiale</li>
+                    <li>Cartographie thématique</li>
+                    <li>Télédétection</li>
+                    <li>Bases de données spatiales</li>
+                    <li>Développement WebSIG</li>
+
+                </ul>
+
+                <h4>Logiciels & technologies</h4>
+
+                <div class="tech-tags">
+
+                    <span>QGIS</span>
+                    <span>PostGIS</span>
+                    <span>GeoServer</span>
+                    <span>Leaflet</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- TRANSFORMATION NUMERIQUE -->
+
+        <article class="expertise-detail">
+
+            <div class="expertise-header">
+
+                <div class="expertise-top">
+                    <i class="fa-solid fa-microchip"></i>
+                    <span>03</span>
+                </div>
+
+                <h3>Transformation numérique</h3>
+
+            </div>
+
+            <div class="expertise-body">
+
+                <h4>Compétences techniques</h4>
+
+                <ul class="competence-list">
+
+                    <li>Développement d'applications</li>
+                    <li>Analyse de données</li>
+                    <li>Intelligence artificielle</li>
+                    <li>Tableaux de bord interactifs</li>
+                    <li>Outils d'aide à la décision</li>
+
+                </ul>
+
+                <h4>Logiciels & technologies</h4>
+
+                <div class="tech-tags">
+
+                    <span>Python</span>
+                    <span>HTML & CSS</span>
+                    <span>JavaScript</span>
+                    <span>Git & GitHub</span>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
    
-<div class="header" id="accueil">
+<!-- PROJETS -->
 
-<img src="photo.jpg" alt="Photo">
+<section id="projets" class="section projects-section">
 
-<div>
+    <p class="section-label">
+        PORTFOLIO & RÉALISATIONS
+    </p>
 
-<h1>ZIBO Chakiratou</h1>
+    <h2>Mes projets et réalisations</h2>
 
-<h2>Ingénieure en Génie Électrique</h2>
+    <p class="section-description">
+        Découvrez mes réalisations en génie électrique,
+        SIG et transformation numérique.
+    </p>
 
-<p>
+    <!-- FILTRES -->
 
-Spécialiste en Transformation Numérique et en SIG
+    <div class="project-filters">
 
-</p>
+        <button class="filter-btn active" data-filter="all">
+            Tous les projets
+        </button>
 
-<p>
+        <button class="filter-btn" data-filter="energie">
+            <i class="fa-solid fa-bolt"></i>
+            Énergie
+        </button>
 
-Ingénieure en génie électrique option énergie électrique, avec une expérience en maintenance énergétique et projets technologiques. Spécialiste en Transformation Numérique et en Informatique appliquée au Système d’Information Géographique (SIG)
+        <button class="filter-btn" data-filter="sig">
+            <i class="fa-solid fa-earth-africa"></i>
+            SIG
+        </button>
 
-</p>
+        <button class="filter-btn" data-filter="digital">
+            <i class="fa-solid fa-microchip"></i>
+            Digital
+        </button>
 
-<button>Me contacter</button>
-
-</div>
-
-</div>
+    </div>
 
 
-<div class="competences" id="competences">
+    <div class="projects-grid">
 
-<div class="carte">HTML</div>
-<div class="carte">CSS</div>
-<div class="carte">QGIS</div>
-<div class="carte">GeoServer</div>
-<div class="carte">Git & GitHub</div>
+        <!-- PROJET 1 -->
 
-</div>
+        <article class="project-card"
+                 data-category="energie sig digital">
 
-<div class="card" id="projetsphares">
+            <div class="project-image">
 
-<h2>Projets Phares</h2>
-<ul>
-  <li>Portfolio professionnel</li>
-  <li>Calculateur électrique</li>
-  <li>Carte interactive avec Leaflet</li>
-  <li>Géoportail SIG</li>
-  <li>Tableau de bord énergétique</li>
-</ul>
+                <img src="images/geoenergy.jpg"
+                     alt="GeoEnergy Priority"
+                     loading="lazy">
 
-</div>
+                <span class="project-status">
+                    Prototype fonctionnel
+                </span>
 
-<div class="card" id="formation&certifications">
+            </div>
 
-<h2>Formation & Certifications</h2>
+            <div class="project-content">
 
-</div>
+                <span class="category">
+                    SIG & Énergie
+                </span>
 
-<div class="card" id="contact">
+                <h3>GeoEnergy Priority</h3>
 
-<h2>Contacts</h2>
+                <p>
+                    Application géospatiale d'aide à la
+                    décision pour la priorisation des
+                    localités à électrifier.
+                </p>
 
-</div>
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>Streamlit</span>
+                    <span>GeoPandas</span>
+                    <span>Folium</span>
+                </div>
 
-   </body>
+            </div>
 
+        </article>
+
+
+        <!-- PROJET 2 -->
+
+        <article class="project-card"
+                 data-category="energie">
+
+            <div class="project-image">
+
+                <img src="images/electricite.jpg"
+                     alt="Étude électrique"
+                     loading="lazy">
+
+                <span class="project-status">
+                    En cours
+                </span>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="category">
+                    Génie électrique
+                </span>
+
+                <h3>Étude électrique d'un bâtiment R+3</h3>
+
+                <p>
+                    Étude et documentation technique
+                    des installations électriques
+                    d'un bâtiment.
+                </p>
+
+                <div class="tech-tags">
+                    <span>AutoCAD</span>
+                    <span>XLPro4</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJET 3 -->
+
+        <article class="project-card"
+                 data-category="energie digital">
+
+            <div class="project-image">
+
+                <img src="images/protection.jpg"
+                     alt="Protection électrique"
+                     loading="lazy">
+
+                <span class="project-status">
+                    Mémoire
+                </span>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="category">
+                    Énergie & Digital
+                </span>
+
+                <h3>
+                    Numérisation du système de
+                    protection différentielle
+                </h3>
+
+                <p>
+                    Étude de numérisation du système
+                    de protection différentielle
+                    du poste de Vêdoko.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Protection électrique</span>
+                    <span>Numérisation</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJET 4 -->
+
+        <article class="project-card"
+                 data-category="sig digital">
+
+            <div class="project-image">
+
+                <img src="images/websig.jpg"
+                     alt="Application WebSIG"
+                     loading="lazy">
+
+                <span class="project-status">
+                    Projet personnel
+                </span>
+
+            </div>
+
+            <div class="project-content">
+
+                <span class="category">
+                    SIG & Digital
+                </span>
+
+                <h3>Développement de WebSIG</h3>
+
+                <p>
+                    Développement d'applications
+                    cartographiques interactives
+                    pour la visualisation des
+                    données géographiques.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Leaflet</span>
+                    <span>JavaScript</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     PARCOURS
+================================== -->
+
+
+<section id="parcours" class="section parcours-section">
+
+    <p class="section-label">MON ITINÉRAIRE</p>
+
+    <h2>Parcours</h2>
+
+    <p class="section-description">
+        Un parcours à la croisée de l'énergie,
+        du SIG et de l'innovation numérique.
+    </p>
+
+
+    <!-- ONGLETS -->
+
+    <div class="parcours-tabs">
+
+        <button type="button"
+                class="parcours-tab active"
+                data-panel="experiences"
+                aria-controls="experiences"
+                aria-pressed="true">
+
+            <i class="fa-solid fa-briefcase"></i>
+
+            Expériences professionnelles
+
+        </button>
+
+        <button type="button"
+                class="parcours-tab"
+                data-panel="formations"
+                aria-controls="formations"
+                aria-pressed="false">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            Formations académiques
+
+        </button>
+
+    </div>
+
+
+    <!-- EXPERIENCES PROFESSIONNELLES -->
+
+    <div id="experiences"
+         class="parcours-panel">
+
+        <div class="career-timeline">
+
+
+            <!-- EXPERIENCE 1 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-earth-africa"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                         2024 — 2026
+                    </span>
+
+                    <h3>
+                        Spécialiste en transformation numérique 
+                        et en informatique appliquée aux SIG
+                    </h3>
+
+                    <h4>
+                        Assistante de l'Expert International
+                        en SIG
+                    </h4>
+
+                    <p>
+                        Appui aux activités géospatiales,
+                        à la gestion des données et aux
+                        processus de transformation numérique.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>Voir les missions</summary>
+
+                        <ul>
+                            <li>
+                                Appui à l'analyse et à l'actualisation de 
+                                systèmes d'information dans le cadre de projets de développement.
+                            </li>
+
+                            <li>
+                                Contribution à des activités SIG, de suivi-évaluation 
+                                et d'actualisationde données relatives à 
+                                l'accès à l'électricité.
+                            </li>
+
+                             <li>
+                                Appui à l'actualisation de la plateforme des 
+                                interventions des partenaires techniques
+                                et financiers du Programme AGORA.
+                            </li>
+
+                            <li>
+                                Contribution à l'audit des systèmes d'information 
+                                des infrastructures des associations de
+                                communes APIDA, ACAD et ADECOB.
+                            </li>
+
+                            
+                            <li>
+                                Participation à des missions liées au P2AE et au 
+                                Programme de Résilience du Système Alimentaire en 
+                                Afrique de l'Ouest.
+                            </li>
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+
+            <!-- EXPERIENCE 2 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        Mai 2024 — Août 2024 & Novembre 2024 - Février 2025
+                    </span>
+
+                    <h3>Ingénieure réseaux stagiaire</h3>
+
+                    <h4>
+                        Communauté Électrique du Bénin (CEB)-Stage
+                    </h4>
+
+                    <p>
+                        Expérience dans le domaine du
+                        transport de l'énergie électrique.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>Voir les missions</summary>
+
+                        <ul>
+
+                            <li>
+                                Maintenance préventive et
+                                curative des transformateurs
+                                de puissance.
+                            </li>
+
+                            
+                            <li>
+                                Participation aux consignations
+                                et déconsignations de tension.
+                            </li>
+
+                            <li>
+                                Surveillance du transport
+                                de l'énergie électrique.
+                            </li>
+
+                            <li>
+                                Formation à l'analyse
+                                des huiles isolantes.
+                            </li>
+
+                            
+                            <li>
+                                Gestion d'un black-out:
+                                acquittement des relais 
+                                de protection et suivi
+                                des indications du système SCADA .
+                            </li>
+
+                            <li>
+                                Étude de numérisation du
+                                système de protection
+                                différentielle du poste
+                                de Vêdoko.
+                            </li>
+
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+
+            <!-- EXPERIENCE 3 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-plug"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        Août 2023 — Septembre 2023
+                    </span>
+
+                    <h3>
+                        Ingénieure stagiaire
+                    </h3>
+
+                    <h4>
+                        Agence Béninoise d'Électrification
+                        Rurale et de Maîtrise d'Énergie
+                        (ABERME)-Stage
+                    </h4>
+
+                    <p>
+                        Activités liées à l'accès à l'électricité 
+                        et à l'électrification rurale.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>Voir les missions</summary>
+
+                        <ul>
+                            <li>
+                                Participation à une étude de faisabilité pour 
+                                l'extension de réseaux électriques HTA/BT 
+                                dans plusieurs localités.
+                            </li>
+
+                             <li>
+                                Contribution à la densification des réseaux HTA/BT 
+                                avec création de postes dans plusieurs communes.
+                            </li>
+
+                             <li>
+                                Participation à l'évaluation technique d'appel d'offres.
+                            </li>
+
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+
+            <!-- EXPERIENCE 4 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-plug"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        Août 2022 — Septembre 2022
+                    </span>
+
+                    <h3>
+                        Ingénieure stagiaire
+                    </h3>
+
+                    <h4>
+                        ARTS TECHNOLOGIES - Stage
+                    </h4>
+
+                    <p>
+                        Expérience dans l'installation et la 
+                        maintenance des équipements.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>Voir les missions</summary>
+
+                        <ul>
+                            <li>
+                                Installation d'un inverseur de source,
+                                des systèmes de détection, 
+                                des caméras de surveillance et des prises électriques.
+                            </li>
+
+                             <li>
+                                Réalisation de piquet de terre.
+                            </li>
+
+                             <li>
+                                Maintenance préventive et corrective sur les appareils.
+                            </li>
+
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+            <!-- EXPERIENCE 5 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-plug"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        Août 2021 — Octobre 2021
+                    </span>
+
+                    <h3>
+                         Technicienne Service de maintenance des 
+                         équipements électrique
+                    </h3>
+
+                    <h4>
+                        Hôpital de zone d'Abomey-Calavi - Stage
+                    </h4>
+
+                    <p>
+                        Expérience dans la maintenance Biomédicale et 
+                        hospitalière.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>Voir les missions</summary>
+
+                        <ul>
+                            <li>
+                                Installation d'un appareil de radiographie 
+                                au niveau de l'imagerie médicale, d'alarme 
+                                et de sonnerie.
+                            </li>
+
+                             <li>
+                                Maintenance corrective des appareils biomédicaux et 
+                                la maintenance du groupe électrogène.
+                            </li>
+
+                             <li>
+                                Réalisation des badges du personnel de l'hôpital.
+                            </li>
+
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+            <!-- EXPERIENCE 6 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-plug"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        Mai 2021 — Août 2021
+                    </span>
+
+                    <h3>
+                         Technicienne Mécatronique
+                    </h3>
+
+                    <h4>
+                        Yen Mekatronic Innovation Center - Stage
+                    </h4>
+
+                    <p>
+                        Expérience dans la mécatronique automobile.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>Voir les missions</summary>
+
+                        <ul>
+                            <li>
+                                Chipturing des calculateurs automobiles (ECM, BSI).
+                            </li>
+
+                             <li>
+                                Programmation avec des Clés intelligentes et 
+                                des logiciels (ECM Titanium, Winols).
+                            </li>
+
+                             <li>
+                                Réalisation d'un système de reconnaissance facial avec arduino.
+                            </li>
+
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+            <!-- EXPERIENCE 7 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-plug"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        Novembre 2020 — Février 2021
+                    </span>
+
+                    <h3>
+                         Technicienne Service de maintenance des 
+                         équipements électrique
+                    </h3>
+
+                    <h4>
+                        CHU-MEL Cotonou - Stage
+                    </h4>
+
+                    <p>
+                        Expérience dans la maintenance Biomédicale et 
+                        hospitalière.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>Voir les missions</summary>
+
+                        <ul>
+                            <li>
+                                Maintenance préventive et corrective des équipements médicaux.
+                            </li>
+
+                             <li>
+                                Installation et test des nouveaux équipements médicaux.
+                            </li>
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+            <!-- EXPERIENCE 8 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-plug"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        Avril 2020 — Juin 2020
+                    </span>
+
+                    <h3>
+                         Technicienne maintenance
+                    </h3>
+
+                    <h4>
+                        Service des infrastructure de 
+                        l'Université Catholique de l'Afrique de 
+                        l'Ouest de Cotonou (UCAO-UUC) - Stage
+                    </h4>
+
+                    <p>
+                        Expérience dans la maintenance des équipements.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>Voir les missions</summary>
+
+                        <ul>
+                            <li>
+                                Maintenance et dépannage des appareils aussi bien sur 
+                                le plan électronique, électrotechnique, qu'informatique.
+                            </li>
+
+                             <li>
+                                Recherches documentaires.
+                            </li>
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- FORMATIONS ACADEMIQUES -->
+
+    <div id="formations"
+         class="parcours-panel"
+         hidden>
+
+        <div class="career-timeline">
+
+
+            <!-- FORMATION 1 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        2025 — 2026
+                    </span>
+
+                    <h3>
+                        Master 2 — Informatique appliquée
+                        aux Systèmes d'Information
+                        Géographique
+                    </h3>
+
+                    <h4>Université de Douala</h4>
+
+                    <p>
+                        Formation spécialisée en informatique
+                        appliquée aux données géographiques
+                        et aux technologies géospatiales.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>
+                            Voir les domaines de formation
+                        </summary>
+
+                        <ul>
+                            <li>Analyse spatiale et cartographie</li>
+                            <li>Bases de données géographiques</li>
+                            <li>Développement WebSIG</li>
+                            <li>Télédétection</li>
+                            <li>Traitement d'images</li>
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+
+            <!-- FORMATION 2 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        Octobre 2024 - Octobre 2025
+                    </span>
+
+                    <h3>
+                        Master spécialisé en Transformation numérique
+                        et Industrie 4.0
+                    </h3>
+
+                    <h4>TECH Global University</h4>
+
+                    <p>
+                        Formation axée sur les technologies
+                        numériques, l'innovation et la
+                        transformation des organisations.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>
+                            Voir les domaines de formation
+                        </summary>
+
+                        <ul>
+                            <li>Transformation numérique</li>
+                            <li>Industrie 4.0</li>
+                            <li>Innovation technologique</li>
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+
+            <!-- FORMATION 3 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        Octobre 2021 - Février 2025
+                    </span>
+
+                    <h3>
+                        Diplôme d'ingénieur de conception
+                        en Génie Électrique
+                    </h3>
+
+                    <h4>Ecole Polytechnique d'Abomey Calavi (EPAC)</h4>
+
+                    <p>
+                        Formation en ingénierie électrique.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>
+                            Voir les domaines de formation
+                        </summary>
+
+                        <ul>
+                            <li>Électrotechnique</li>
+                            <li>Réseaux électriques</li>
+                            <li>Systèmes énergétiques</li>
+                            <li>Machines électriques</li>
+                            <li>Automatisme</li>
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+            <!-- FORMATION 4 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        Octobre 2017 - Juin 2020
+                    </span>
+
+                    <h3>
+                        Diplôme de Licence Professionnelle
+                        en Science de l'Ingénieur - Electronique
+                    </h3>
+
+                    <h4>Université Catholique de l'Afrique de 
+                        l'Ouest de Cotonou (UCAO-UUC)</h4>
+
+                    <p>
+                        Formation en électronique.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>
+                            Voir les domaines de formation
+                        </summary>
+
+                        <ul>
+                            <li>Informatique</li>
+                            <li>Electronique</li>
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+             <!-- FORMATION 5 -->
+
+            <article class="career-item">
+
+                <div class="career-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+
+                <div class="career-card">
+
+                    <span class="career-date">
+                        2016 - 2017
+                    </span>
+
+                    <h3>
+                        Diplôme de Baccalauréat
+                    </h3>
+
+                    <h4>Collège Catholique les Hibiscus 
+                        de Parakou</h4>
+
+                    <p>
+                        Cours Secondaire.
+                    </p>
+
+                    <details class="career-details">
+
+                        <summary>
+                            Voir les domaines de formation
+                        </summary>
+
+                        <ul>
+                            <li>Série C</li>
+                        </ul>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
+<!-- =================================
+     CERTIFICATIONS
+================================== -->
+
+<section id="certifications"
+         class="section certifications-section">
+
+    <p class="section-label">
+        FORMATION CONTINUE
+    </p>
+
+    <h2>Certificats & Attestations</h2>
+
+    <p class="section-description">
+        Un engagement continu dans le développement
+        de mes compétences techniques et professionnelles.
+    </p>
+
+    <p class="certification-note">
+
+        <i class="fa-solid fa-shield-halved"></i>
+
+        Les justificatifs sont disponibles sur demande.
+
+    </p>
+
+    <!-- FILTRES -->
+
+    <div class="cert-filters">
+
+        <button type="button"
+                class="cert-filter active"
+                data-filter="all">
+            Tous les certificats
+        </button>
+
+        <button type="button"
+                class="cert-filter"
+                data-filter="energie">
+            <i class="fa-solid fa-bolt"></i>
+            Énergie
+        </button>
+
+        <button type="button"
+                class="cert-filter"
+                data-filter="sig">
+            <i class="fa-solid fa-earth-africa"></i>
+            SIG
+        </button>
+
+        <button type="button"
+                class="cert-filter"
+                data-filter="digital">
+            <i class="fa-solid fa-microchip"></i>
+            Digital
+        </button>
+
+        <button type="button"
+                class="cert-filter"
+                data-filter="gestion">
+            <i class="fa-solid fa-clipboard-list"></i>
+            Gestion de projets
+        </button>
+
+    </div>
+
+    <!-- CARTES GENEREES PAR JAVASCRIPT -->
+
+    <div id="certifications-grid"
+         class="certifications-grid">
+    </div>
+
+</section>
+
+
+
+    
+<!-- =================================
+     CONTACT PROFESSIONNEL
+================================== -->
+
+<section id="contact" class="section contact-section">
+
+    <p class="section-label">
+        ÉCHANGEONS
+    </p>
+
+    <h2>Contact professionnel</h2>
+
+    <p class="contact-description">
+        Ouverte aux opportunités professionnelles,
+        aux collaborations et aux projets innovants
+        dans les domaines de l'énergie, du SIG et de la transformation numérique.
+    </p>
+
+    <div class="contact-grid">
+
+        <!-- EMAIL -->
+
+        <article class="contact-card">
+
+            <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <h3>E-mail</h3>
+
+            <p>Échangeons sur vos projets.</p>
+
+            <a href="mailto:zibochakira@gmail.com"
+               class="contact-link">
+
+                Me contacter
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </article>
+
+
+        <!-- LINKEDIN -->
+
+        <article class="contact-card">
+
+            <div class="contact-icon">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+
+            <h3>LinkedIn</h3>
+
+            <p>Mon réseau professionnel.</p>
+
+            <a href="https://www.linkedin.com/in/chakiratou-zibo-772168227"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-link">
+
+                Voir mon profil
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </article>
+
+
+        <!-- GITHUB -->
+
+       <!-- <article class="contact-card">
+
+            <div class="contact-icon">
+                <i class="fa-brands fa-github"></i>
+            </div>
+
+            <h3>GitHub</h3>
+
+            <p>Mes réalisations informatiques.</p>
+
+            <a href="URL_GITHUB"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="contact-link">
+
+                Explorer mes projets
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a> 
+
+        </article> -->
+
+    </div>
+
+</section>
+
+    <!-- PIED DE PAGE -->
+
+    
+<!-- =================================
+     FOOTER
+================================== -->
+
+<footer class="main-footer">
+
+    <a href="#accueil" class="footer-logo">
+        ZC<span>.</span>
+    </a>
+
+    <p class="footer-specialite">
+        Énergie • SIG • Transformation numérique
+    </p>
+
+    <div class="footer-line"></div>
+
+    <p class="footer-copyright">
+        © 2026 — Tous droits réservés.
+    </p>
+
+    <a href="#accueil" class="back-to-top">
+        <i class="fa-solid fa-arrow-up"></i>
+        Retour en haut
+    </a>
+
+</footer>
+
+
+    <script src="script.js"></script>
+    <script src="translations.js"></script>
+
+</body>
 
 </html>

@@ -112,7 +112,7 @@ img {
     min-height: 85vh;
     padding: 80px 8%;
     display: flex;
-    align-items: center;
+    align-items: start;
     justify-content: space-between;
     gap: 60px;
 
@@ -2459,5 +2459,136 @@ body.dark-mode .stat-item:hover {
     }
 
 }
+
+.about-grid {
+    align-items: start;
+}
+
+.about-skills {
+    align-self: start;
+}
+
+/* Décalage des sections sous le menu fixe */
+
+section[id] {
+    scroll-margin-top: 120px;
+}
+
+
+/* =================================
+   FOOTER PROFESSIONNEL
+================================== */
+
+.professional-footer {
+    background: #101827;
+    color: #ffffff;
+    padding: 60px 8% 30px;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.12);
+}
+
+.footer-logo {
+    display: inline-block;
+    font-size: 42px;
+    font-weight: 800;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-logo span {
+    color: #34d399;
+}
+
+.footer-signature {
+    color: #cbd5e1;
+    font-size: 16px;
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+/* COORDONNEES */
+
+.footer-coordinates {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    max-width: 1000px;
+    margin: 45px auto;
+}
+
+.footer-info {
+    text-align: center;
+}
+
+.footer-info i {
+    color: #34d399;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.footer-info h4 {
+    color: #ffffff;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.footer-info p,
+.footer-info a {
+    color: #cbd5e1;
+    font-size: 15px;
+    text-decoration: none;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.footer-info a:hover {
+    color: #34d399;
+}
+
+/* PARTIE INFERIEURE */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 25px;
+}
+
+.footer-bottom p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.footer-back-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #34d399;
+    text-decoration: none;
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+.footer-back-top:hover {
+    color: #ffffff;
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 768px) {
+
+    .footer-coordinates {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .professional-footer {
+        padding: 45px 6% 25px;
+    }
+
+    .footer-signature {
+        font-size: 14px;
+    }
+
+}
+
 
 

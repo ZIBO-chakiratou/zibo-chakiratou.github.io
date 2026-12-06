@@ -15,62 +15,94 @@ const traductions = {
     "Certifications": "Certifications",
     "Contact": "Contact",
 
-    // ACCUEIL
+   
 
-    "ÉNERGIE • SIG • TRANSFORMATION NUMÉRIQUE":
-        "ENERGY • GIS • DIGITAL TRANSFORMATION",
+// =====================================
+// ACCUEIL - FR / EN
+// =====================================
 
-    "Ingénieure en Génie Électrique":
-        "Electrical Engineer",
+"ÉNERGIE • INTELLIGENCE GÉOSPATIALE • INNOVATION NUMÉRIQUE":
+    "ENERGY • GEOSPATIAL INTELLIGENCE • DIGITAL INNOVATION",
 
-    "Spécialiste en transformation numérique et en informatique appliquée aux systèmes d'information géographique.":
-        "Specialist in digital transformation and computer science applied to Geographic Information Systems (GIS).",
+"Ingénieure en Génie Électrique":
+    "Electrical Engineer",
 
-    "Transformer les données et les technologies en solutions énergétiques durables.":
-        "Turning data and technology into sustainable energy solutions.",
+"Spécialiste en transformation numérique et en informatique appliquée aux systèmes d'information géographique.":
+    "Specialist in digital transformation and computer science applied to Geographic Information Systems (GIS).",
 
-    "Découvrir mes projets": "Explore my projects",
-    "Mon parcours": "My career",
+"Je combine l'ingénierie, les données géospatiales et les technologies numériques pour concevoir des solutions innovantes, optimiser les infrastructures et accompagner la transition énergétique.":
+    "I combine engineering, geospatial data and digital technologies to develop innovative solutions, optimize infrastructure and support the energy transition.",
 
-    // A PROPOS
+"Découvrir mes réalisations":
+    "Explore my projects",
 
-    "QUI SUIS-JE ?": "WHO AM I?",
-    "À propos de moi": "About me",
+"Explorer mon parcours":
+    "Explore my career journey",
 
-    "Un profil pluridisciplinaire au service du développement durable.":
-        "A multidisciplinary profile dedicated to sustainable development.",
 
-    "À l'intersection du génie électrique, du SIG et de la transformation numérique, je m'intéresse à la conception de solutions innovantes pour répondre aux défis énergétiques et territoriaux.":
-        "At the intersection of electrical engineering, GIS and digital transformation, I am interested in designing innovative solutions to address energy and territorial challenges.",
 
-    "Mon ambition est de contribuer à une meilleure gestion des infrastructures, à la planification énergétique et à l'amélioration des processus de prise de décision grâce aux données territoriaux et aux technologies numériques.":
-        "My ambition is to contribute to better infrastructure management, energy planning and improved decision-making through geospatial data and digital technologies.",
+// =====================================
+// A PROPOS - FR / EN
+// =====================================
 
-    "Ma vision": "My vision",
+"MON IDENTITÉ PROFESSIONNELLE":
+    "MY PROFESSIONAL IDENTITY",
 
-    "Connecter l'énergie, les données et les territoires.":
-        "Connecting energy, data and territories.",
+"À propos de moi":
+    "About me",
 
-    "Génie électrique": "Electrical engineering",
+"L'ingénierie et l'intelligence des données au service d'un avenir durable.":
+    "Engineering and data intelligence for a sustainable future.",
 
-    "Énergie et infrastructures électriques":
-        "Energy and electrical infrastructure",
+"Ingénieure en Génie Électrique, spécialiste en transformation numérique et en informatique appliquée aux systèmes d'information géographique (SIG), je développe une approche pluridisciplinaire à la croisée de l'énergie, de la donnée et de l'innovation technologique.":
+    "As an Electrical Engineer specializing in digital transformation and computer science applied to Geographic Information Systems (GIS), I bring a multidisciplinary approach to the intersection of energy, data and technological innovation.",
 
-    "SIG": "GIS",
+"Je mobilise mes compétences pour contribuer à la conception et à l'optimisation des infrastructures, à la planification énergétique, à la valorisation des données et au développement de solutions numériques d'aide à la décision.":
+    "I leverage my skills to contribute to infrastructure design and optimization, energy planning, data-driven insights and the development of digital decision-support solutions.",
 
-    "Analyse spatiale et intelligence territoriale":
-        "Spatial analysis and territorial intelligence",
+"Animée par une démarche d'apprentissage continu, j'approfondis mes compétences en intelligence artificielle, en ingénierie des données et en technologies géospatiales avancées.":
+    "Committed to continuous learning, I am expanding my skills in artificial intelligence, data engineering and advanced geospatial technologies.",
 
-    "Transformation numérique":
-        "Digital transformation",
+"Mon ambition est de contribuer à des projets à fort impact, notamment en Afrique, en transformant les défis énergétiques et territoriaux en opportunités d'innovation et de développement durable.":
+    "My ambition is to contribute to high-impact projects, particularly in Africa, by turning energy and territorial challenges into opportunities for innovation and sustainable development.",
 
-    "Innovation et solutions digitales":
-        "Innovation and digital solutions",
+"Ma vision":
+    "My vision",
 
-    "Aide à la décision": "Decision support",
+"Connecter l'énergie, les données et l'innovation pour construire des infrastructures plus intelligentes, performantes et durables.":
+    "Connecting energy, data and innovation to build smarter, more efficient and sustainable infrastructure.",
 
-    "Analyse de données et planification":
-        "Data analysis and planning",
+
+
+// =====================================
+// CARTES DE COMPETENCES - FR / EN
+// =====================================
+
+"Ingénierie énergétique":
+    "Energy Engineering",
+
+"Études techniques, infrastructures électriques et planification énergétique.":
+    "Technical studies, electrical infrastructure and energy planning.",
+
+"Intelligence géospatiale":
+    "Geospatial Intelligence",
+
+"Analyse spatiale, cartographie, WebSIG et intelligence territoriale.":
+    "Spatial analysis, mapping, Web GIS and territorial intelligence.",
+
+"Transformation numérique & Data":
+    "Digital Transformation & Data",
+
+"Développement d'applications, valorisation des données et innovation technologique.":
+    "Application development, data-driven insights and technological innovation.",
+
+"Planification & Aide à la décision":
+    "Planning & Decision Support",
+
+"Analyse multicritère, suivi-évaluation et outils d'aide à la décision.":
+    "Multi-criteria analysis, monitoring and evaluation, and decision-support tools.",
+
+
 
     // INDICATEURS INTERACTIFS
 
@@ -494,10 +526,20 @@ const traductions = {
     "Énergie • SIG • Transformation numérique":
         "Energy • GIS • Digital transformation",
 
-    "© 2026 — Tous droits réservés.":
-        "© 2026 — All rights reserved.",
+    "Téléphone":
+        "Phone",
 
-    "Retour en haut": "Back to top",
+    "Email":
+        "Email",
+
+    "Localisation":
+        "Location",
+
+    "© 2026 ZIBO Chakiratou — Tous droits réservés.":
+        "© 2026 ZIBO Chakiratou — All rights reserved.",
+
+    "Retour en haut":
+        "Back to top",
 
     // ATTRIBUTS ET ACCESSIBILITE
 
